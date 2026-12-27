@@ -59,7 +59,7 @@ Developed a **two-page interactive dashboard**.
 - Churn by Contract Type
 - Customer Churn by Gender
 
-![Customer Churn Overview](Images/Dashboard_Page_1.webp)
+![Customer Churn Overview](telco%20png1.png)
 
 ### Page 2: Customer Risk & Revenue Analysis
 
@@ -76,7 +76,7 @@ Developed a **two-page interactive dashboard**.
 - Monthly Charges by Contract
 - Churn Rate by Monthly Charges
 
-![Customer Risk and Revenue Analysis](Images/Dashboard_Page_2.webp)
+![Customer Risk and Revenue Analysis](telco%20png2.png)
 
 ## 6. Key Business Questions
 
