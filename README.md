@@ -39,6 +39,10 @@ Key activities performed:
 - Correlation analysis.
 - Business insights generation.
 
+## 🐍 Python Code
+
+[View Complete Python Code](Python/Telo.com%20churn%20.ipynb)
+
 ## 5. Power BI – Dashboard
 
 Developed a **two-page interactive dashboard**.
