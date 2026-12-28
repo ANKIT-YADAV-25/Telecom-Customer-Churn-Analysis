@@ -42,8 +42,9 @@ Key activities performed:
 
 ## 🐍 Python Code
 
-[View Complete Python Code](./Telo.com%20churn%20.ipynb)
+## Python Project Notebook
 
+[View Bank Loan Default Analysis Notebook](./Bank%20laon.default.ipynb)
 ## 5. Power BI – Dashboard
 
 Developed a **two-page interactive dashboard**.
