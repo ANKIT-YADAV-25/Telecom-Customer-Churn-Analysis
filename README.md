@@ -39,12 +39,9 @@ Key activities performed:
 - Correlation analysis.
 - Business insights generation.
 
-
-## 🐍 Python Code
-
 ## Python Project Notebook
 
-[View Bank Loan Default Analysis Notebook](./Bank%20laon.default.ipynb)
+[📓 View Telecom Customer Churn Analysis Notebook](./Telo.com%20churn%20.ipynb)
 ## 5. Power BI – Dashboard
 
 Developed a **two-page interactive dashboard**.
